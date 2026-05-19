@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic Space Exploration Landing Page",
+  "description": "A cinematically inspired, interactive landing page for space exploration with liquid-glass aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
